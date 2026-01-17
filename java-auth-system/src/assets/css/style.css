@@ -1,0 +1,182 @@
+/* =========================================================
+   GLOBAL THEME — for all screens (Menu, Login, Register, Dashboards)
+   ========================================================= */
+
+/* === General Layout === */
+.root {
+    -fx-background-color: linear-gradient(to bottom right, #ffffff, #f3f5fa);
+    -fx-font-family: 'Segoe UI', sans-serif;
+}
+
+/* === Labels (default) === */
+.label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #2e2e2e;
+}
+
+/* === Titles === */
+.title-label {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1f2a44;
+    -fx-padding: 10 0 15 0;
+}
+
+.subtitle-label {
+    -fx-font-size: 13px;
+    -fx-text-fill: #5f6f89;
+    -fx-padding: 0 0 20 0;
+}
+
+/* === Welcome Text (Menu) === */
+.welcome-label {
+    -fx-font-size: 15px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #2a4d7a;
+    -fx-padding: 5 0 20 0;
+}
+
+/* =========================================================
+   FORM ELEMENTS
+   ========================================================= */
+
+/* === Text Fields & Password Fields === */
+.text-field,
+.password-field {
+    -fx-pref-width: 250px;
+    -fx-padding: 8;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+    -fx-border-color: #c8cdd9;
+    -fx-background-color: #ffffff;
+    -fx-font-size: 13px;
+    -fx-text-fill: #333;
+}
+
+.text-field:focused,
+.password-field:focused {
+    -fx-border-color: #0078ff;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,120,255,0.3), 6, 0, 0, 0);
+}
+
+/* === TextField Prompts (placeholder text) === */
+.text-field .text,
+.password-field .text {
+    -fx-prompt-text-fill: derive(-fx-control-inner-background, -30%);
+}
+
+/* =========================================================
+   🎛 BUTTONS
+   ========================================================= */
+
+.button {
+    -fx-pref-width: 220px;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-padding: 10 0;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 4, 0, 0, 1);
+}
+
+/* --- Primary (blue gradient) --- */
+.primary-btn {
+    -fx-background-color: linear-gradient(to right, #0077ff, #00b0ff);
+    -fx-text-fill: white;
+}
+.primary-btn:hover {
+    -fx-background-color: linear-gradient(to right, #0062d4, #008fcc);
+}
+.primary-btn:pressed {
+    -fx-background-color: linear-gradient(to right, #004b9c, #007bb1);
+}
+
+/* --- Secondary (gray) --- */
+.secondary-btn {
+    -fx-background-color: #e0e0e0;
+    -fx-text-fill: #333;
+}
+.secondary-btn:hover {
+    -fx-background-color: #d1d1d1;
+}
+.secondary-btn:pressed {
+    -fx-background-color: #bfbfbf;
+}
+
+/* --- Danger (red, optional for admin delete etc.) --- */
+.danger-btn {
+    -fx-background-color: linear-gradient(to right, #ff4d4d, #ff8080);
+    -fx-text-fill: white;
+}
+.danger-btn:hover {
+    -fx-background-color: linear-gradient(to right, #e13b3b, #ff6666);
+}
+.danger-btn:pressed {
+    -fx-background-color: linear-gradient(to right, #c32d2d, #ff4d4d);
+}
+
+/* =========================================================
+   MENU & DASHBOARD LAYOUTS
+   ========================================================= */
+
+/* Containers */
+.vbox {
+    -fx-alignment: center;
+    -fx-spacing: 10;
+}
+
+/* Dashboard sections */
+.dashboard-section {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #dce2ec;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-padding: 20;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.05), 8, 0, 0, 1);
+}
+
+/* === Image / Logo === */
+.image-view {
+    -fx-padding: 10;
+    -fx-alignment: center;
+}
+
+/* =========================================================
+   💬 ALERT DIALOGS
+   ========================================================= */
+
+.dialog-pane {
+    -fx-font-family: 'Segoe UI';
+    -fx-font-size: 13px;
+}
+
+/* =========================================================
+   DARK MODE SUPPORT (future toggle)
+   ========================================================= */
+
+.root.dark-mode {
+    -fx-background-color: linear-gradient(to bottom right, #1f1f1f, #2b2d31);
+}
+
+.root.dark-mode .label,
+.root.dark-mode .title-label,
+.root.dark-mode .subtitle-label {
+    -fx-text-fill: #e3e3e3;
+}
+
+.root.dark-mode .text-field,
+.root.dark-mode .password-field {
+    -fx-background-color: #2b2b2b;
+    -fx-border-color: #555;
+    -fx-text-fill: #fff;
+}
+
+.root.dark-mode .primary-btn {
+    -fx-background-color: linear-gradient(to right, #0090ff, #00c0ff);
+}
+
+.root.dark-mode .secondary-btn {
+    -fx-background-color: #3a3a3a;
+    -fx-text-fill: #ccc;
+}
